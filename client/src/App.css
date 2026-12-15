@@ -1,0 +1,7 @@
+/*
+ * DevFlow application styles live in component CSS modules
+ * (AuthLayout, TextInput, Button, pages, ProtectedRoute).
+ * This file is intentionally kept minimal and is imported by
+ * App.jsx for backwards compatibility with the starter template.
+ * Global resets and theme tokens are in index.css.
+ */
